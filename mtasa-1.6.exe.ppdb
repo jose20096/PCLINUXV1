@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+#Author: licjoseanibal
+#mtasa-1.6.exe
+#Rating=1-5
+export PW_VULKAN_USE="2"
+export PW_WINE_USE="PROTON_LG_10-8"
+export PW_PREFIX_NAME="DEFAULT"
+export PORTPROTON_NAME="MTA San Andreas"
+export FILE_DESCRIPTION="Multi Theft Auto Full Installer"
+export FILE_SHA256SUM="4ae430238ef7800fbb5aa3a225edb0506e1593171f5f24e317b57c5568ec47c5"
